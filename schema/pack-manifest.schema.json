@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Null Vertical Pack Manifest",
+  "type": "object",
+  "required": [
+    "pack_id",
+    "name",
+    "vertical",
+    "version",
+    "summary",
+    "target_personas",
+    "integrations",
+    "approval_policy",
+    "monetization",
+    "success_metrics",
+    "artifacts"
+  ],
+  "properties": {
+    "pack_id": { "type": "string" },
+    "name": { "type": "string" },
+    "vertical": { "type": "string" },
+    "version": { "type": "string" },
+    "summary": { "type": "string" },
+    "target_personas": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "integrations": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "approval_policy": {
+      "type": "object",
+      "required": ["recommended_model", "high_risk_actions"],
+      "properties": {
+        "recommended_model": { "type": "string" },
+        "high_risk_actions": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "monetization": {
+      "type": "object",
+      "required": ["pricing_model", "buyer_value"],
+      "properties": {
+        "pricing_model": { "type": "string" },
+        "buyer_value": { "type": "string" }
+      }
+    },
+    "success_metrics": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "artifacts": {
+      "type": "object",
+      "required": ["overview", "dashboard", "demo_flow"],
+      "properties": {
+        "overview": { "type": "string" },
+        "dashboard": { "type": "string" },
+        "demo_flow": { "type": "string" }
+      }
+    }
+  }
+}

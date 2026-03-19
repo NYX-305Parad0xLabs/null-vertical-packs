@@ -1,0 +1,23 @@
+{
+  "pack_id": "pack-template-001",
+  "name": "Pack Template",
+  "vertical": "template",
+  "version": "1.0.0",
+  "summary": "Reusable manifest template for vertical packs.",
+  "target_personas": ["operator"],
+  "integrations": ["example-system"],
+  "approval_policy": {
+    "recommended_model": "human-in-the-loop",
+    "high_risk_actions": ["financial settlement", "customer messaging"]
+  },
+  "monetization": {
+    "pricing_model": "monthly subscription",
+    "buyer_value": "Reusable operations automation with measurable ROI."
+  },
+  "success_metrics": ["time saved", "error reduction"],
+  "artifacts": {
+    "overview": "OVERVIEW.md",
+    "dashboard": "dashboard.json",
+    "demo_flow": "DEMO.md"
+  }
+}

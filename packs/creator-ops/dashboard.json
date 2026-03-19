@@ -1,0 +1,9 @@
+{
+  "widgets": [
+    "pipeline_value_by_stage",
+    "deliverables_due_this_week",
+    "blocked_approvals",
+    "revenue_reconciliation_summary"
+  ]
+}
+

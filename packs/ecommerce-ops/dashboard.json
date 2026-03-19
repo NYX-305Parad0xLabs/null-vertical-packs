@@ -1,0 +1,9 @@
+{
+  "widgets": [
+    "order_exception_queue",
+    "refund_approval_board",
+    "inventory_risk_heatmap",
+    "campaign_anomaly_digest"
+  ]
+}
+

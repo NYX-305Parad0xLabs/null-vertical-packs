@@ -1,0 +1,23 @@
+{
+  "pack_id": "support-helpdesk-ops-001",
+  "name": "Support Helpdesk Operations Pack",
+  "vertical": "support/helpdesk operations",
+  "version": "1.0.0",
+  "summary": "Automates ticket triage, escalation routing, SLA risk detection, and post-resolution review for support teams.",
+  "target_personas": ["support manager", "team lead", "qa reviewer"],
+  "integrations": ["zendesk", "slack", "email", "knowledge-base", "status-page"],
+  "approval_policy": {
+    "recommended_model": "lead approval for credits, escalated messaging, and public incident responses",
+    "high_risk_actions": ["issue service credit", "send escalated customer response", "publish incident-facing status note"]
+  },
+  "monetization": {
+    "pricing_model": "team subscription with premium SLA analytics",
+    "buyer_value": "Improves triage consistency, reduces SLA misses, and tightens resolution quality control."
+  },
+  "success_metrics": ["first response SLA", "escalation turnaround", "resolution QA score", "repeat-contact rate"],
+  "artifacts": {
+    "overview": "OVERVIEW.md",
+    "dashboard": "dashboard.json",
+    "demo_flow": "DEMO.md"
+  }
+}

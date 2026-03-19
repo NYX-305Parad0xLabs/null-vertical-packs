@@ -1,0 +1,23 @@
+{
+  "pack_id": "founder-research-ops-001",
+  "name": "Founder Research Operations Pack",
+  "vertical": "founder research operations",
+  "version": "1.0.0",
+  "summary": "Automates market monitoring, competitor tracking, investor prep briefs, and structured research digest creation for founders and strategy teams.",
+  "target_personas": ["founder", "chief of staff", "strategy operator"],
+  "integrations": ["web-research", "notion", "email", "calendar", "marketplace"],
+  "approval_policy": {
+    "recommended_model": "founder approval for outbound investor messaging and externally shared research summaries",
+    "high_risk_actions": ["send investor update", "share competitor brief externally", "publish research memo to board channel"]
+  },
+  "monetization": {
+    "pricing_model": "premium strategy ops subscription",
+    "buyer_value": "Turns fragmented research into repeatable strategic brief production and decision support."
+  },
+  "success_metrics": ["brief preparation time", "research freshness", "decision memo turnaround", "meeting prep completeness"],
+  "artifacts": {
+    "overview": "OVERVIEW.md",
+    "dashboard": "dashboard.json",
+    "demo_flow": "DEMO.md"
+  }
+}

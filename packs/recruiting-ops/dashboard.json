@@ -1,0 +1,9 @@
+{
+  "widgets": [
+    "applicant_priority_queue",
+    "interview_coordination_risk_panel",
+    "scorecard_completion_tracker",
+    "overdue_candidate_followup"
+  ]
+}
+

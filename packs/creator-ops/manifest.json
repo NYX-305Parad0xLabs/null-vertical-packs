@@ -1,0 +1,23 @@
+{
+  "pack_id": "creator-ops-001",
+  "name": "Creator Operations Pack",
+  "vertical": "creator operations",
+  "version": "1.0.0",
+  "summary": "Automates sponsorship tracking, production approvals, content publishing review, and revenue follow-up for creator teams.",
+  "target_personas": ["creator operator", "talent manager", "brand partnerships lead"],
+  "integrations": ["gmail", "notion", "youtube", "stripe", "google-drive"],
+  "approval_policy": {
+    "recommended_model": "manager approval for sponsor messaging and payout changes",
+    "high_risk_actions": ["send sponsor commitment email", "modify payout status", "publish sponsored deliverable"]
+  },
+  "monetization": {
+    "pricing_model": "monthly subscription plus onboarding package",
+    "buyer_value": "Reduces sponsorship operations overhead and improves on-time deliverable execution."
+  },
+  "success_metrics": ["sponsor response SLA", "on-time deliverable rate", "campaign revenue captured", "revision cycle time"],
+  "artifacts": {
+    "overview": "OVERVIEW.md",
+    "dashboard": "dashboard.json",
+    "demo_flow": "DEMO.md"
+  }
+}

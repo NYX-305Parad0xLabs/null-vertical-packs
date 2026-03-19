@@ -1,0 +1,23 @@
+{
+  "pack_id": "recruiting-ops-001",
+  "name": "Recruiting Operations Pack",
+  "vertical": "recruiting operations",
+  "version": "1.0.0",
+  "summary": "Automates applicant triage, interview coordination review, candidate scorecard prep, and recruiter follow-up workflows.",
+  "target_personas": ["recruiting coordinator", "talent partner", "hiring manager"],
+  "integrations": ["ats", "calendar", "email", "notion", "video-meeting-platform"],
+  "approval_policy": {
+    "recommended_model": "recruiter approval for candidate-facing messages beyond standard scheduling templates",
+    "high_risk_actions": ["send rejection note", "change interview panel", "share candidate summary externally"]
+  },
+  "monetization": {
+    "pricing_model": "seat-based subscription plus workflow setup",
+    "buyer_value": "Improves applicant response consistency and reduces coordinator overhead."
+  },
+  "success_metrics": ["time to first response", "interview scheduling cycle time", "scorecard completion rate", "candidate follow-up SLA"],
+  "artifacts": {
+    "overview": "OVERVIEW.md",
+    "dashboard": "dashboard.json",
+    "demo_flow": "DEMO.md"
+  }
+}

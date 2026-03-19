@@ -1,0 +1,9 @@
+{
+  "widgets": [
+    "sla_breach_risk_board",
+    "escalation_queue",
+    "credit_approval_queue",
+    "resolution_qa_score_panel"
+  ]
+}
+

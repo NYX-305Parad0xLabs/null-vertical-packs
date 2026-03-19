@@ -1,0 +1,9 @@
+{
+  "widgets": [
+    "lead_response_sla",
+    "appointment_confirmation_board",
+    "inventory_aging_alerts",
+    "finance_packet_tracker"
+  ]
+}
+

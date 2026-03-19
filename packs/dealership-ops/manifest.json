@@ -1,0 +1,23 @@
+{
+  "pack_id": "dealership-ops-001",
+  "name": "Dealership Operations Pack",
+  "vertical": "dealership operations",
+  "version": "1.0.0",
+  "summary": "Automates lead routing, appointment follow-up, inventory watchlists, and financing approval prep for dealership teams.",
+  "target_personas": ["sales manager", "BDC operator", "finance coordinator"],
+  "integrations": ["crm", "dealer-dms", "sms", "email", "calendar"],
+  "approval_policy": {
+    "recommended_model": "sales manager approval for pricing exceptions and finance handoffs",
+    "high_risk_actions": ["send pricing exception", "commit financing document request", "modify appointment outcome"]
+  },
+  "monetization": {
+    "pricing_model": "per rooftop subscription with onboarding fee",
+    "buyer_value": "Improves lead response speed, appointment show rate, and financing handoff quality."
+  },
+  "success_metrics": ["lead response time", "appointment show rate", "inventory aging alerts resolved", "finance packet completion rate"],
+  "artifacts": {
+    "overview": "OVERVIEW.md",
+    "dashboard": "dashboard.json",
+    "demo_flow": "DEMO.md"
+  }
+}

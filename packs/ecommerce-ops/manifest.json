@@ -1,0 +1,23 @@
+{
+  "pack_id": "ecommerce-ops-001",
+  "name": "E-commerce Operations Pack",
+  "vertical": "e-commerce operations",
+  "version": "1.0.0",
+  "summary": "Automates order exception handling, inventory alerts, fulfillment escalations, and campaign performance digests for online stores.",
+  "target_personas": ["operations manager", "retention lead", "fulfillment coordinator"],
+  "integrations": ["shopify", "klaviyo", "zendesk", "warehouse-system", "stripe"],
+  "approval_policy": {
+    "recommended_model": "ops approval for refund exceptions and campaign-triggered discount changes",
+    "high_risk_actions": ["issue manual refund", "change discount logic", "override fulfillment state"]
+  },
+  "monetization": {
+    "pricing_model": "subscription plus GMV-based tiering",
+    "buyer_value": "Reduces order exceptions, improves recovery speed, and creates clearer ops visibility."
+  },
+  "success_metrics": ["exception resolution time", "inventory stockout lead time", "refund turnaround", "campaign anomaly response time"],
+  "artifacts": {
+    "overview": "OVERVIEW.md",
+    "dashboard": "dashboard.json",
+    "demo_flow": "DEMO.md"
+  }
+}
